@@ -1,0 +1,116 @@
+/* GENERAL BACKGROUND */
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-right: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffe27d;
+}
+
+/* Logout Button */
+.logout-btn {
+  margin-right: 20px;
+  padding: 8px 18px;
+  background: #ff5252;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff3333;
+  transform: scale(1.05);
+}
+
+/* Username Badge */
+.user-name {
+  font-weight: 600;
+  background: #ffe27d;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* CONTENT */
+.home-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  padding: 20px;
+}
+
+.welcome-box {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 50px;
+  border-radius: 20px;
+  width: 450px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.welcome-box h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.welcome-box p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ffe27d;
+  color: #333;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #fff;
+  transform: scale(1.05);
+}
